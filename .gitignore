@@ -161,3 +161,4 @@ cython_debug/
 
 # Default vector stores location
 vector_stores/
+.env
